@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.2
+
+### Changed
+
+- Clearer My InCharge setup instructions: after entering the OTP code, right-click the canceled `login?code=...` request in the DevTools Network tab and choose Copy > Copy URL to get the callback link.
+- The HACS and hassfest validation workflows no longer run on a daily schedule, so GitHub no longer disables them after 60 days without activity. They still run on every push and pull request.
+
 ## v0.6.1
 
 ### Added
